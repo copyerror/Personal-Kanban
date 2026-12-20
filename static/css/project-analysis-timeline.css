@@ -1,0 +1,29 @@
+.project-analysis .analysis-timeline{overflow-x:auto;background:#fff}
+.project-analysis .timeline-canvas{position:relative;min-height:0;padding:0;background:linear-gradient(180deg,#fbfcfe 0,#fff 54%,#fbfcfe 100%)}
+.project-analysis .timeline-lane-title{position:absolute;left:34px;width:24px;padding:6px 5px;color:#344054;background:#f8fafc;border:1px solid #e3e9f1;border-radius:6px;font-size:10px;font-weight:700;line-height:1.25;letter-spacing:0;writing-mode:vertical-rl;text-orientation:mixed;text-align:center;z-index:2}
+.project-analysis .timeline-lane-title.plan,.project-analysis .timeline-lane-title.actual{color:#344054}
+.project-analysis .timeline-lane-track{position:absolute;border-top:1px solid #f0f2f5}
+.project-analysis .timeline-lane-track.actual{border-top:0;border-bottom:1px solid #f0f2f5}
+.project-analysis .timeline-axis{position:absolute;height:1px;background:#dce3ed}
+.project-analysis .timeline-axis:before{content:"";position:absolute;left:0;right:0;top:0;border-top:1px dashed #edf0f4}
+.project-analysis .timeline-year{position:absolute;left:-32px;top:0;color:#98a2b3;font-size:8px;font-weight:400;line-height:1;white-space:nowrap;transform:translateY(-50%)}
+.project-analysis .timeline-tick{position:absolute;top:-24px;color:#98a2b3;font-size:8px;line-height:1;transform:translateX(-50%);white-space:nowrap}
+.project-analysis .timeline-tick:after{content:"";position:absolute;left:50%;top:17px;height:7px;border-left:1px solid #dce3ed}
+.project-analysis .today-line{position:absolute;width:0;border-left:1px dashed #f97066;background:transparent;z-index:5}
+.project-analysis .today-line span{position:absolute;top:var(--today-label-top,0px);left:50%;padding:3px 6px;color:#d92d20;background:#fff1f0;border-radius:5px;font-size:8px;line-height:1;white-space:nowrap;transform:translate(-50%,-100%)}
+.project-analysis .timeline-block{--status-color:#98a2b3;position:absolute;z-index:2;height:59px;padding:8px 11px;display:flex;align-items:flex-start;justify-content:center;gap:3px;overflow:visible;color:#344054;background:#fff;border:1px solid #dce3ed;border-radius:9px;box-shadow:0 3px 10px rgba(16,24,40,.07);font-size:9px;line-height:1.25;white-space:nowrap}
+.project-analysis .timeline-block.completed{--status-color:#12a874}.project-analysis .timeline-block.early{--status-color:#3b9eea}.project-analysis .timeline-block.blocked{--status-color:#ef4444}.project-analysis .timeline-block.in_progress{--status-color:#f5c400}.project-analysis .timeline-block.not_started{--status-color:#b8c0cc}
+.project-analysis .timeline-connector{position:absolute;width:1px;background:#cfd6df;opacity:.72;z-index:0;pointer-events:none}
+.project-analysis .timeline-block strong{display:block;max-width:100%;overflow:hidden;color:#344054;font-size:10px;font-weight:700;text-overflow:ellipsis;line-height:1.25}
+.project-analysis .timeline-block small{display:block;max-width:100%;overflow:hidden;color:#98a2b3;font-size:8px;opacity:1;text-overflow:ellipsis;line-height:1.25}
+.project-analysis .timeline-block strong,.project-analysis .timeline-block small,.project-analysis .timeline-resize{position:relative;z-index:1}
+.project-analysis .timeline-block.plan,.project-analysis .timeline-block.actual{flex-direction:column}
+.project-analysis .timeline-block.actual.completed,.project-analysis .timeline-block.actual.early,.project-analysis .timeline-block.actual.blocked,.project-analysis .timeline-block.actual.in_progress,.project-analysis .timeline-block.actual.not_started{color:#344054;background:#fff;border-color:#dce3ed}
+.project-analysis .timeline-block.plan:before{content:"";position:absolute;top:-2px;left:10px;right:10px;height:3px;background:var(--status-color)}
+.project-analysis .timeline-block.actual small{color:#98a2b3}
+.project-analysis .timeline-resize{position:absolute;top:0;right:-1px;width:12px;height:100%;cursor:ew-resize}
+.project-analysis .timeline-resize:after{content:"";position:absolute;right:1px;top:9px;bottom:9px;width:3px;height:auto;background:var(--status-color);border-radius:0;opacity:1}
+.project-analysis .analysis-project-title{display:flex;flex-direction:column;gap:5px}.project-analysis .analysis-project-title>strong{color:#17233d;font-size:14px}.project-analysis .analysis-duration{display:flex;gap:12px;color:#667085;font-size:9px}.project-analysis .analysis-duration b{color:#344054;font-weight:700}
+.project-analysis .analysis-summary span{background:#fff;font-weight:700}.project-analysis .analysis-summary span b{color:inherit;font-weight:700}.project-analysis .analysis-summary .done{color:#087c60;background:#fff}.project-analysis .analysis-summary .early{color:#287fc4;background:#fff}.project-analysis .analysis-summary .late{color:#d92d20;background:#fff}.project-analysis .analysis-summary .doing{color:#b07c00;background:#fff}.project-analysis .analysis-summary .waiting{color:#667085;background:#fff}
+.project-analysis .timeline-empty{padding:50px 20px;color:#98a2b3;text-align:center;font-size:10px}
+@media(max-width:760px){.project-analysis .timeline-lane-title{left:24px}.project-analysis .timeline-year{left:-42px}.project-analysis .timeline-lane-track,.project-analysis .timeline-axis{left:66px!important}.project-analysis .today-line{margin-left:-20px}.project-analysis .timeline-canvas{width:max-content!important}}

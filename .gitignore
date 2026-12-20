@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.lnk
+*.sqlite3*
+*.log
+*.bundle
+/docs/项目复盘*.md
+/docs/CODEX_PROGRESS.md
+data/*
+!data/.gitkeep
+staticfiles/

@@ -1,0 +1,21 @@
+[project]
+name = "my-studio"
+version = "0.1.0"
+description = "本地单用户个人工作室看板"
+requires-python = ">=3.12"
+dependencies = [
+  "Django>=5.2,<5.3",
+  "httpx>=0.28,<0.29",
+  "python-dotenv>=1.1,<2",
+  "waitress>=3.0,<4",
+  "whitenoise>=6.9,<7",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.4,<9", "pytest-django>=4.11,<5"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings"
+python_files = ["test_*.py"]
+addopts = "-q"
+

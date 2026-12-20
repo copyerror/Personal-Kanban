@@ -1,0 +1,3 @@
+from django.urls import path
+from . import views
+urlpatterns=[path("",views.interest_list,name="interest_list"),path("new/",views.interest_form,name="interest_new"),path("batch-delete/",views.interest_batch_delete,name="interest_batch_delete"),path("<int:pk>/edit/",views.interest_form,name="interest_edit"),path("<int:pk>/delete/",views.interest_delete,name="interest_delete"),path("<int:pk>/archive/",views.interest_archive,name="interest_archive"),path("channels/<int:pk>/rename/",views.channel_rename,name="channel_rename"),path("channels/<int:pk>/delete/",views.channel_delete,name="channel_delete")]
